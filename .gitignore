@@ -4,3 +4,4 @@
 tests/test_customenv/my_local_dir/*
 /dist/
 /tmp/
+.venv

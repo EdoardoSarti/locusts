@@ -19,6 +19,11 @@ scheduler   oar
 number_of_processors	4			# Number of processors to use on the local machine
 
 ### Singularity
-singularity		singularity
-singularity_container	~/giacomofiorin_default_encompass-development.sif
+singularity		singularity # apptainer
+singularity_container	~/containers/Ubuntu1804-EncoMPASS-2024-10-29.sif
 singularity_modload	module load singularity
+
+
+
+transfer_archive  True
+stagger_time  500
